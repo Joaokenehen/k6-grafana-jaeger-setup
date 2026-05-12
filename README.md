@@ -67,11 +67,7 @@ Foi construído um script utilizando OpenTelemetry que gera Spans pai e filhos. 
 **Como testar:**
 1. Suba o container do **Jaeger** (All-in-One) com suporte nativo a OTLP:
    ```bash
-   docker run -d --name jaeger \
-     -e COLLECTOR_OTLP_ENABLED=true \
-     -p 16686:16686 \
-     -p 4318:4318 \
-     jaegertracing/all-in-one:latest
+   docker run -d --name jaeger -e COLLECTOR_OTLP_ENABLED=true -p 16686:16686 -p 4318:4318 jaegertracing/all-in-one:latest
    ```
 2. Após o Jaeger inicializar, execute o simulador de trace:
    ```bash
