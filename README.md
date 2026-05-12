@@ -11,7 +11,7 @@ Antes de iniciar, certifique-se de ter os seguintes itens instalados no seu ambi
 
 Abra um terminal na pasta do projeto e instale as dependências do Node.js utilizadas nos simuladores:
 ```bash
-npm install express prom-client @opentelemetry/api @opentelemetry/sdk-trace-base @opentelemetry/sdk-trace-node @opentelemetry/exporter-trace-otlp-http @opentelemetry/resources
+npm install
 ```
 
 ---
